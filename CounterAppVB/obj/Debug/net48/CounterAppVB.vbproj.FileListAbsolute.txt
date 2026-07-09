@@ -1,0 +1,11 @@
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\bin\Debug\net48\CounterAppVB.exe.config
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\bin\Debug\net48\CounterAppVB.exe
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\bin\Debug\net48\CounterAppVB.pdb
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\obj\Debug\net48\CounterAppVB.vbproj.AssemblyReference.cache
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\obj\Debug\net48\CounterAppVB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\obj\Debug\net48\CounterAppVB.AssemblyInfoInputs.cache
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\obj\Debug\net48\CounterAppVB.AssemblyInfo.vb
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\obj\Debug\net48\CounterAppVB.vbproj.CoreCompileInputs.cache
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\obj\Debug\net48\CounterAppVB.sourcelink.json
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\obj\Debug\net48\CounterAppVB.exe
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterAppVB\obj\Debug\net48\CounterAppVB.pdb

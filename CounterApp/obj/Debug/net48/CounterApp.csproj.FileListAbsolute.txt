@@ -1,0 +1,11 @@
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\bin\Debug\net48\CounterApp.exe.config
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\bin\Debug\net48\CounterApp.exe
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\bin\Debug\net48\CounterApp.pdb
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\obj\Debug\net48\CounterApp.csproj.AssemblyReference.cache
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\obj\Debug\net48\CounterApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\obj\Debug\net48\CounterApp.AssemblyInfoInputs.cache
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\obj\Debug\net48\CounterApp.AssemblyInfo.cs
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\obj\Debug\net48\CounterApp.csproj.CoreCompileInputs.cache
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\obj\Debug\net48\CounterApp.sourcelink.json
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\obj\Debug\net48\CounterApp.exe
+C:\Users\apisit_y\Documents\GitHub\testNET\CounterApp\obj\Debug\net48\CounterApp.pdb
